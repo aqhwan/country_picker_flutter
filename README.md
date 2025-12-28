@@ -39,6 +39,10 @@ A Flutter package for displaying a list of countries, states, and cities in Arab
 
 ## **New Features**
 
+- **No Israel:** The library don't include Israel in the list of countries because Israel is not a countrie #free_palastine.
+
+- **Flexible UI:** It's now easy insha'Allah to align the CountryPicker widget using stuff like Center of Align widget.
+
 - **First package to support multilingual database:** The library provides a database for countries, states, and cities with support for multiple languages, including Arabic.
 
 <img src="https://github.com/hezbr/csc_picker_plus/blob/main/screenshots/arabic%20view.gif?raw=true"  alt="Show in Arabic Language" width="240" />
