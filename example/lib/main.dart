@@ -1,4 +1,4 @@
-import 'package:csc_picker_plus/csc_picker_plus.dart';
+import 'package:country_picker_flutter/country_picker_flutter.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -49,7 +49,7 @@ class _MyHomePageState extends State<MyHomePage> {
           child: Column(
             children: [
               /// Adding CSC Picker Plus Widget in app
-              CSCPickerPlus(
+              CountryPicker(
                 /// Enable disable state dropdown [OPTIONAL PARAMETER]
                 showStates: true,
 

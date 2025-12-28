@@ -1,5 +1,4 @@
-# csc_picker_plus 
-![version](https://img.shields.io/badge/version-0.0.3-blue.svg)  ![version](https://img.shields.io/badge/NullSefety-True-brightgreen) ![version](https://img.shields.io/badge/WASM-True-red) 
+# country_picker_flutter
 
 A Flutter package for displaying a list of countries, states, and cities in Arabic, English, or the native language based on selection. It also allows users to search for countries, states, and cities worldwide.
 
@@ -56,10 +55,10 @@ A Flutter package for displaying a list of countries, states, and cities in Arab
 
 ## **How to Use**
 
-To use this Package, add `csc_picker_plus` as a [dependency in your pubspec.yaml](https://flutter.io/platform-plugins/).
+To use this Package, add `country_picker_flutter` as a [dependency in your pubspec.yaml](https://flutter.io/platform-plugins/).
 
 ```dart
-CSCPickerPlus(
+CountryPicker(
   countryStateLanguage: CountryStateLanguage.arabic,
   // countryStateLanguage: CountryStateLanguage.englishOrNative,
   onCountryChanged: (value) {
@@ -211,7 +210,7 @@ you will get feedback in onChanged functions.
 ### **Example**
 
 ```dart
-import 'package:csc_picker_plus/csc_picker_plus.dart';
+import 'package:country_picker_flutter/country_picker_flutter.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -224,13 +223,13 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'CSC Picker Plus Demo',
+      title: 'Country Picker Demo',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
         visualDensity: VisualDensity.adaptivePlatformDensity,
       ),
-      home: const MyHomePage(title: 'CSC Picker Plus'),
+      home: const MyHomePage(title: 'Country Picker'),
     );
   }
 }
@@ -261,8 +260,8 @@ class _MyHomePageState extends State<MyHomePage> {
           height: 600,
           child: Column(
             children: [
-              /// Adding CSC Picker Plus Widget in app
-              CSCPickerPlus(
+              /// Adding Country Picker Plus Widget in app
+              CountryPicker(
                 /// Enable disable state dropdown [OPTIONAL PARAMETER]
                 showStates: true,
 
@@ -303,13 +302,13 @@ class _MyHomePageState extends State<MyHomePage> {
                 cityDropdownLabel: "City",
 
                 /// Default Country [OPTIONAL PARAMETER]
-                // defaultCountry: CscCountry.Yemen,
+                // defaultCountry: Countrys.Yemen,
 
                 /// Country Filter [OPTIONAL PARAMETER]
                 // countryFilter: const [
-                //   CscCountry.Yemen,
-                //   CscCountry.Saudi_Arabia,
-                //   CscCountry.United_States,
+                //   Countrys.Yemen,
+                //   Countrys.Saudi_Arabia,
+                //   Countrys.United_States,
                 // ],
 
                 /// Disable country dropdown (Note: use it with default country)
@@ -387,20 +386,3 @@ class _MyHomePageState extends State<MyHomePage> {
   }
 }
 ```
-<br>
-<br>
-
-## **Contact**
-
-For any inquiries or questions, please feel free to contact me:
-
-**Email:** [eng.hezbr@gmail.com](mailto:eng.hezbr@gmail.com)
-
-**GitHub:** [Hezbr Al-humaidi](https://github.com/hezbr)
-
-**LinkedIn:** [Hezbr Al-humaidi](https://www.linkedin.com/in/hezbr)
-
-<br>
-
-### **Special Thanks to**
-- Altaf Razzaque, csc_picker [csc_picker](https://github.com/altafc22/csc_picker)

@@ -13,7 +13,7 @@ enum Layout { vertical, horizontal }
 
 enum CountryFlag { SHOW_IN_DROP_DOWN_ONLY, ENABLE, DISABLE }
 
-enum CscCountry {
+enum Countrys {
   Afghanistan,
   Aland_Islands,
   Albania,
@@ -119,7 +119,6 @@ enum CscCountry {
   Iran,
   Iraq,
   Ireland,
-  Israel,
   Italy,
   Jamaica,
   Japan,
@@ -263,7 +262,7 @@ enum CscCountry {
   Zimbabwe,
   Kosovo,
   Curacao,
-  Sint_Maarten_Dutch_part
+  Sint_Maarten_Dutch_part,
 }
 
 /// Enum for language selection for countries and states
@@ -272,257 +271,256 @@ enum CountryStateLanguage { arabic, englishOrNative }
 /// Enum for language selection for cities
 enum CityLanguage { native }
 
-const Map<CscCountry, int> Countries = {
-  CscCountry.Afghanistan: 0,
-  CscCountry.Aland_Islands: 1,
-  CscCountry.Albania: 2,
-  CscCountry.Algeria: 3,
-  CscCountry.American_Samoa: 4,
-  CscCountry.Andorra: 5,
-  CscCountry.Angola: 6,
-  CscCountry.Anguilla: 7,
-  CscCountry.Antarctica: 8,
-  CscCountry.Antigua_And_Barbuda: 9,
-  CscCountry.Argentina: 10,
-  CscCountry.Armenia: 11,
-  CscCountry.Aruba: 12,
-  CscCountry.Australia: 13,
-  CscCountry.Austria: 14,
-  CscCountry.Azerbaijan: 15,
-  CscCountry.Bahamas_The: 16,
-  CscCountry.Bahrain: 17,
-  CscCountry.Bangladesh: 18,
-  CscCountry.Barbados: 19,
-  CscCountry.Belarus: 20,
-  CscCountry.Belgium: 21,
-  CscCountry.Belize: 22,
-  CscCountry.Benin: 23,
-  CscCountry.Bermuda: 24,
-  CscCountry.Bhutan: 25,
-  CscCountry.Bolivia: 26,
-  CscCountry.Bosnia_and_Herzegovina: 27,
-  CscCountry.Botswana: 28,
-  CscCountry.Bouvet_Island: 29,
-  CscCountry.Brazil: 30,
-  CscCountry.British_Indian_Ocean_Territory: 31,
-  CscCountry.Brunei: 32,
-  CscCountry.Bulgaria: 33,
-  CscCountry.Burkina_Faso: 34,
-  CscCountry.Burundi: 35,
-  CscCountry.Cambodia: 36,
-  CscCountry.Cameroon: 37,
-  CscCountry.Canada: 38,
-  CscCountry.Cape_Verde: 39,
-  CscCountry.Cayman_Islands: 40,
-  CscCountry.Central_African_Republic: 41,
-  CscCountry.Chad: 42,
-  CscCountry.Chile: 43,
-  CscCountry.China: 44,
-  CscCountry.Christmas_Island: 45,
-  CscCountry.Cocos_Keeling_Islands: 46,
-  CscCountry.Colombia: 47,
-  CscCountry.Comoros: 48,
-  CscCountry.Congo: 49,
-  CscCountry.Congo_The_Democratic_Republic_Of_The: 50,
-  CscCountry.Cook_Islands: 51,
-  CscCountry.Costa_Rica: 52,
-  CscCountry.Cote_D_Ivoire_Ivory_Coast: 53,
-  CscCountry.Croatia_Hrvatska: 54,
-  CscCountry.Cuba: 55,
-  CscCountry.Cyprus: 56,
-  CscCountry.Czech_Republic: 57,
-  CscCountry.Denmark: 58,
-  CscCountry.Djibouti: 59,
-  CscCountry.Dominica: 60,
-  CscCountry.Dominican_Republic: 61,
-  CscCountry.East_Timor: 62,
-  CscCountry.Ecuador: 63,
-  CscCountry.Egypt: 64,
-  CscCountry.El_Salvador: 65,
-  CscCountry.Equatorial_Guinea: 66,
-  CscCountry.Eritrea: 67,
-  CscCountry.Estonia: 68,
-  CscCountry.Ethiopia: 69,
-  CscCountry.Falkland_Islands: 70,
-  CscCountry.Faroe_Islands: 71,
-  CscCountry.Fiji_Islands: 72,
-  CscCountry.Finland: 73,
-  CscCountry.France: 74,
-  CscCountry.French_Guiana: 75,
-  CscCountry.French_Polynesia: 76,
-  CscCountry.French_Southern_Territories: 77,
-  CscCountry.Gabon: 78,
-  CscCountry.Gambia_The: 79,
-  CscCountry.Georgia: 80,
-  CscCountry.Germany: 81,
-  CscCountry.Ghana: 82,
-  CscCountry.Gibraltar: 83,
-  CscCountry.Greece: 84,
-  CscCountry.Greenland: 85,
-  CscCountry.Grenada: 86,
-  CscCountry.Guadeloupe: 87,
-  CscCountry.Guam: 88,
-  CscCountry.Guatemala: 89,
-  CscCountry.Guernsey_and_Alderney: 90,
-  CscCountry.Guinea: 91,
-  CscCountry.Guinea_Bissau: 92,
-  CscCountry.Guyana: 93,
-  CscCountry.Haiti: 94,
-  CscCountry.Heard_Island_and_McDonald_Islands: 95,
-  CscCountry.Honduras: 96,
-  CscCountry.Hong_Kong_S_A_R: 97,
-  CscCountry.Hungary: 98,
-  CscCountry.Iceland: 99,
-  CscCountry.India: 100,
-  CscCountry.Indonesia: 101,
-  CscCountry.Iran: 102,
-  CscCountry.Iraq: 103,
-  CscCountry.Ireland: 104,
-  CscCountry.Israel: 105,
-  CscCountry.Italy: 106,
-  CscCountry.Jamaica: 107,
-  CscCountry.Japan: 108,
-  CscCountry.Jersey: 109,
-  CscCountry.Jordan: 110,
-  CscCountry.Kazakhstan: 111,
-  CscCountry.Kenya: 112,
-  CscCountry.Kiribati: 113,
-  CscCountry.Korea_North: 114,
-  CscCountry.Korea_South: 115,
-  CscCountry.Kuwait: 116,
-  CscCountry.Kyrgyzstan: 117,
-  CscCountry.Laos: 118,
-  CscCountry.Latvia: 119,
-  CscCountry.Lebanon: 120,
-  CscCountry.Lesotho: 121,
-  CscCountry.Liberia: 122,
-  CscCountry.Libya: 123,
-  CscCountry.Liechtenstein: 124,
-  CscCountry.Lithuania: 125,
-  CscCountry.Luxembourg: 126,
-  CscCountry.Macau_S_A_R: 127,
-  CscCountry.Macedonia: 128,
-  CscCountry.Madagascar: 129,
-  CscCountry.Malawi: 130,
-  CscCountry.Malaysia: 131,
-  CscCountry.Maldives: 132,
-  CscCountry.Mali: 133,
-  CscCountry.Malta: 134,
-  CscCountry.Man_Isle_of: 135,
-  CscCountry.Marshall_Islands: 136,
-  CscCountry.Martinique: 137,
-  CscCountry.Mauritania: 138,
-  CscCountry.Mauritius: 139,
-  CscCountry.Mayotte: 140,
-  CscCountry.Mexico: 141,
-  CscCountry.Micronesia: 142,
-  CscCountry.Moldova: 143,
-  CscCountry.Monaco: 144,
-  CscCountry.Mongolia: 145,
-  CscCountry.Montenegro: 146,
-  CscCountry.Montserrat: 147,
-  CscCountry.Morocco: 148,
-  CscCountry.Mozambique: 149,
-  CscCountry.Myanmar: 150,
-  CscCountry.Namibia: 151,
-  CscCountry.Nauru: 152,
-  CscCountry.Nepal: 153,
-  CscCountry.Bonaire_Sint_Eustatius_and_Saba: 154,
-  CscCountry.Netherlands_The: 155,
-  CscCountry.New_Caledonia: 156,
-  CscCountry.New_Zealand: 157,
-  CscCountry.Nicaragua: 158,
-  CscCountry.Niger: 159,
-  CscCountry.Nigeria: 160,
-  CscCountry.Niue: 161,
-  CscCountry.Norfolk_Island: 162,
-  CscCountry.Northern_Mariana_Islands: 163,
-  CscCountry.Norway: 164,
-  CscCountry.Oman: 165,
-  CscCountry.Pakistan: 166,
-  CscCountry.Palau: 167,
-  CscCountry.Palestinian_Territory_Occupied: 168,
-  CscCountry.Panama: 169,
-  CscCountry.Papua_new_Guinea: 170,
-  CscCountry.Paraguay: 171,
-  CscCountry.Peru: 172,
-  CscCountry.Philippines: 173,
-  CscCountry.Pitcairn_Island: 174,
-  CscCountry.Poland: 175,
-  CscCountry.Portugal: 176,
-  CscCountry.Puerto_Rico: 177,
-  CscCountry.Qatar: 178,
-  CscCountry.Reunion: 179,
-  CscCountry.Romania: 180,
-  CscCountry.Russia: 181,
-  CscCountry.Rwanda: 182,
-  CscCountry.Saint_Helena: 183,
-  CscCountry.Saint_Kitts_And_Nevis: 184,
-  CscCountry.Saint_Lucia: 185,
-  CscCountry.Saint_Pierre_and_Miquelon: 186,
-  CscCountry.Saint_Vincent_And_The_Grenadines: 187,
-  CscCountry.Saint_Barthelemy: 188,
-  CscCountry.Saint_Martin_French_part: 189,
-  CscCountry.Samoa: 190,
-  CscCountry.San_Marino: 191,
-  CscCountry.Sao_Tome_and_Principe: 192,
-  CscCountry.Saudi_Arabia: 193,
-  CscCountry.Senegal: 194,
-  CscCountry.Serbia: 195,
-  CscCountry.Seychelles: 196,
-  CscCountry.Sierra_Leone: 197,
-  CscCountry.Singapore: 198,
-  CscCountry.Slovakia: 199,
-  CscCountry.Slovenia: 200,
-  CscCountry.Solomon_Islands: 201,
-  CscCountry.Somalia: 202,
-  CscCountry.South_Africa: 203,
-  CscCountry.South_Georgia: 204,
-  CscCountry.South_Sudan: 205,
-  CscCountry.Spain: 206,
-  CscCountry.Sri_Lanka: 207,
-  CscCountry.Sudan: 208,
-  CscCountry.Suriname: 209,
-  CscCountry.Svalbard_And_Jan_Mayen_Islands: 210,
-  CscCountry.Swaziland: 211,
-  CscCountry.Sweden: 212,
-  CscCountry.Switzerland: 213,
-  CscCountry.Syria: 214,
-  CscCountry.Taiwan: 215,
-  CscCountry.Tajikistan: 216,
-  CscCountry.Tanzania: 217,
-  CscCountry.Thailand: 218,
-  CscCountry.Togo: 219,
-  CscCountry.Tokelau: 220,
-  CscCountry.Tonga: 221,
-  CscCountry.Trinidad_And_Tobago: 222,
-  CscCountry.Tunisia: 223,
-  CscCountry.Turkey: 224,
-  CscCountry.Turkmenistan: 225,
-  CscCountry.Turks_And_Caicos_Islands: 226,
-  CscCountry.Tuvalu: 227,
-  CscCountry.Uganda: 228,
-  CscCountry.Ukraine: 229,
-  CscCountry.United_Arab_Emirates: 230,
-  CscCountry.United_Kingdom: 231,
-  CscCountry.United_States: 232,
-  CscCountry.United_States_Minor_Outlying_Islands: 233,
-  CscCountry.Uruguay: 234,
-  CscCountry.Uzbekistan: 235,
-  CscCountry.Vanuatu: 236,
-  CscCountry.Vatican_City_State_Holy_See: 237,
-  CscCountry.Venezuela: 238,
-  CscCountry.Vietnam: 239,
-  CscCountry.Virgin_Islands_British: 240,
-  CscCountry.Virgin_Islands_US: 241,
-  CscCountry.Wallis_And_Futuna_Islands: 242,
-  CscCountry.Western_Sahara: 243,
-  CscCountry.Yemen: 244,
-  CscCountry.Zambia: 245,
-  CscCountry.Zimbabwe: 246,
-  CscCountry.Kosovo: 247,
-  CscCountry.Curacao: 248,
-  CscCountry.Sint_Maarten_Dutch_part: 249,
+const Map<Countrys, int> Countries = {
+  Countrys.Afghanistan: 0,
+  Countrys.Aland_Islands: 1,
+  Countrys.Albania: 2,
+  Countrys.Algeria: 3,
+  Countrys.American_Samoa: 4,
+  Countrys.Andorra: 5,
+  Countrys.Angola: 6,
+  Countrys.Anguilla: 7,
+  Countrys.Antarctica: 8,
+  Countrys.Antigua_And_Barbuda: 9,
+  Countrys.Argentina: 10,
+  Countrys.Armenia: 11,
+  Countrys.Aruba: 12,
+  Countrys.Australia: 13,
+  Countrys.Austria: 14,
+  Countrys.Azerbaijan: 15,
+  Countrys.Bahamas_The: 16,
+  Countrys.Bahrain: 17,
+  Countrys.Bangladesh: 18,
+  Countrys.Barbados: 19,
+  Countrys.Belarus: 20,
+  Countrys.Belgium: 21,
+  Countrys.Belize: 22,
+  Countrys.Benin: 23,
+  Countrys.Bermuda: 24,
+  Countrys.Bhutan: 25,
+  Countrys.Bolivia: 26,
+  Countrys.Bosnia_and_Herzegovina: 27,
+  Countrys.Botswana: 28,
+  Countrys.Bouvet_Island: 29,
+  Countrys.Brazil: 30,
+  Countrys.British_Indian_Ocean_Territory: 31,
+  Countrys.Brunei: 32,
+  Countrys.Bulgaria: 33,
+  Countrys.Burkina_Faso: 34,
+  Countrys.Burundi: 35,
+  Countrys.Cambodia: 36,
+  Countrys.Cameroon: 37,
+  Countrys.Canada: 38,
+  Countrys.Cape_Verde: 39,
+  Countrys.Cayman_Islands: 40,
+  Countrys.Central_African_Republic: 41,
+  Countrys.Chad: 42,
+  Countrys.Chile: 43,
+  Countrys.China: 44,
+  Countrys.Christmas_Island: 45,
+  Countrys.Cocos_Keeling_Islands: 46,
+  Countrys.Colombia: 47,
+  Countrys.Comoros: 48,
+  Countrys.Congo: 49,
+  Countrys.Congo_The_Democratic_Republic_Of_The: 50,
+  Countrys.Cook_Islands: 51,
+  Countrys.Costa_Rica: 52,
+  Countrys.Cote_D_Ivoire_Ivory_Coast: 53,
+  Countrys.Croatia_Hrvatska: 54,
+  Countrys.Cuba: 55,
+  Countrys.Cyprus: 56,
+  Countrys.Czech_Republic: 57,
+  Countrys.Denmark: 58,
+  Countrys.Djibouti: 59,
+  Countrys.Dominica: 60,
+  Countrys.Dominican_Republic: 61,
+  Countrys.East_Timor: 62,
+  Countrys.Ecuador: 63,
+  Countrys.Egypt: 64,
+  Countrys.El_Salvador: 65,
+  Countrys.Equatorial_Guinea: 66,
+  Countrys.Eritrea: 67,
+  Countrys.Estonia: 68,
+  Countrys.Ethiopia: 69,
+  Countrys.Falkland_Islands: 70,
+  Countrys.Faroe_Islands: 71,
+  Countrys.Fiji_Islands: 72,
+  Countrys.Finland: 73,
+  Countrys.France: 74,
+  Countrys.French_Guiana: 75,
+  Countrys.French_Polynesia: 76,
+  Countrys.French_Southern_Territories: 77,
+  Countrys.Gabon: 78,
+  Countrys.Gambia_The: 79,
+  Countrys.Georgia: 80,
+  Countrys.Germany: 81,
+  Countrys.Ghana: 82,
+  Countrys.Gibraltar: 83,
+  Countrys.Greece: 84,
+  Countrys.Greenland: 85,
+  Countrys.Grenada: 86,
+  Countrys.Guadeloupe: 87,
+  Countrys.Guam: 88,
+  Countrys.Guatemala: 89,
+  Countrys.Guernsey_and_Alderney: 90,
+  Countrys.Guinea: 91,
+  Countrys.Guinea_Bissau: 92,
+  Countrys.Guyana: 93,
+  Countrys.Haiti: 94,
+  Countrys.Heard_Island_and_McDonald_Islands: 95,
+  Countrys.Honduras: 96,
+  Countrys.Hong_Kong_S_A_R: 97,
+  Countrys.Hungary: 98,
+  Countrys.Iceland: 99,
+  Countrys.India: 100,
+  Countrys.Indonesia: 101,
+  Countrys.Iran: 102,
+  Countrys.Iraq: 103,
+  Countrys.Ireland: 104,
+  Countrys.Italy: 106,
+  Countrys.Jamaica: 107,
+  Countrys.Japan: 108,
+  Countrys.Jersey: 109,
+  Countrys.Jordan: 110,
+  Countrys.Kazakhstan: 111,
+  Countrys.Kenya: 112,
+  Countrys.Kiribati: 113,
+  Countrys.Korea_North: 114,
+  Countrys.Korea_South: 115,
+  Countrys.Kuwait: 116,
+  Countrys.Kyrgyzstan: 117,
+  Countrys.Laos: 118,
+  Countrys.Latvia: 119,
+  Countrys.Lebanon: 120,
+  Countrys.Lesotho: 121,
+  Countrys.Liberia: 122,
+  Countrys.Libya: 123,
+  Countrys.Liechtenstein: 124,
+  Countrys.Lithuania: 125,
+  Countrys.Luxembourg: 126,
+  Countrys.Macau_S_A_R: 127,
+  Countrys.Macedonia: 128,
+  Countrys.Madagascar: 129,
+  Countrys.Malawi: 130,
+  Countrys.Malaysia: 131,
+  Countrys.Maldives: 132,
+  Countrys.Mali: 133,
+  Countrys.Malta: 134,
+  Countrys.Man_Isle_of: 135,
+  Countrys.Marshall_Islands: 136,
+  Countrys.Martinique: 137,
+  Countrys.Mauritania: 138,
+  Countrys.Mauritius: 139,
+  Countrys.Mayotte: 140,
+  Countrys.Mexico: 141,
+  Countrys.Micronesia: 142,
+  Countrys.Moldova: 143,
+  Countrys.Monaco: 144,
+  Countrys.Mongolia: 145,
+  Countrys.Montenegro: 146,
+  Countrys.Montserrat: 147,
+  Countrys.Morocco: 148,
+  Countrys.Mozambique: 149,
+  Countrys.Myanmar: 150,
+  Countrys.Namibia: 151,
+  Countrys.Nauru: 152,
+  Countrys.Nepal: 153,
+  Countrys.Bonaire_Sint_Eustatius_and_Saba: 154,
+  Countrys.Netherlands_The: 155,
+  Countrys.New_Caledonia: 156,
+  Countrys.New_Zealand: 157,
+  Countrys.Nicaragua: 158,
+  Countrys.Niger: 159,
+  Countrys.Nigeria: 160,
+  Countrys.Niue: 161,
+  Countrys.Norfolk_Island: 162,
+  Countrys.Northern_Mariana_Islands: 163,
+  Countrys.Norway: 164,
+  Countrys.Oman: 165,
+  Countrys.Pakistan: 166,
+  Countrys.Palau: 167,
+  Countrys.Palestinian_Territory_Occupied: 168,
+  Countrys.Panama: 169,
+  Countrys.Papua_new_Guinea: 170,
+  Countrys.Paraguay: 171,
+  Countrys.Peru: 172,
+  Countrys.Philippines: 173,
+  Countrys.Pitcairn_Island: 174,
+  Countrys.Poland: 175,
+  Countrys.Portugal: 176,
+  Countrys.Puerto_Rico: 177,
+  Countrys.Qatar: 178,
+  Countrys.Reunion: 179,
+  Countrys.Romania: 180,
+  Countrys.Russia: 181,
+  Countrys.Rwanda: 182,
+  Countrys.Saint_Helena: 183,
+  Countrys.Saint_Kitts_And_Nevis: 184,
+  Countrys.Saint_Lucia: 185,
+  Countrys.Saint_Pierre_and_Miquelon: 186,
+  Countrys.Saint_Vincent_And_The_Grenadines: 187,
+  Countrys.Saint_Barthelemy: 188,
+  Countrys.Saint_Martin_French_part: 189,
+  Countrys.Samoa: 190,
+  Countrys.San_Marino: 191,
+  Countrys.Sao_Tome_and_Principe: 192,
+  Countrys.Saudi_Arabia: 193,
+  Countrys.Senegal: 194,
+  Countrys.Serbia: 195,
+  Countrys.Seychelles: 196,
+  Countrys.Sierra_Leone: 197,
+  Countrys.Singapore: 198,
+  Countrys.Slovakia: 199,
+  Countrys.Slovenia: 200,
+  Countrys.Solomon_Islands: 201,
+  Countrys.Somalia: 202,
+  Countrys.South_Africa: 203,
+  Countrys.South_Georgia: 204,
+  Countrys.South_Sudan: 205,
+  Countrys.Spain: 206,
+  Countrys.Sri_Lanka: 207,
+  Countrys.Sudan: 208,
+  Countrys.Suriname: 209,
+  Countrys.Svalbard_And_Jan_Mayen_Islands: 210,
+  Countrys.Swaziland: 211,
+  Countrys.Sweden: 212,
+  Countrys.Switzerland: 213,
+  Countrys.Syria: 214,
+  Countrys.Taiwan: 215,
+  Countrys.Tajikistan: 216,
+  Countrys.Tanzania: 217,
+  Countrys.Thailand: 218,
+  Countrys.Togo: 219,
+  Countrys.Tokelau: 220,
+  Countrys.Tonga: 221,
+  Countrys.Trinidad_And_Tobago: 222,
+  Countrys.Tunisia: 223,
+  Countrys.Turkey: 224,
+  Countrys.Turkmenistan: 225,
+  Countrys.Turks_And_Caicos_Islands: 226,
+  Countrys.Tuvalu: 227,
+  Countrys.Uganda: 228,
+  Countrys.Ukraine: 229,
+  Countrys.United_Arab_Emirates: 230,
+  Countrys.United_Kingdom: 231,
+  Countrys.United_States: 232,
+  Countrys.United_States_Minor_Outlying_Islands: 233,
+  Countrys.Uruguay: 234,
+  Countrys.Uzbekistan: 235,
+  Countrys.Vanuatu: 236,
+  Countrys.Vatican_City_State_Holy_See: 237,
+  Countrys.Venezuela: 238,
+  Countrys.Vietnam: 239,
+  Countrys.Virgin_Islands_British: 240,
+  Countrys.Virgin_Islands_US: 241,
+  Countrys.Wallis_And_Futuna_Islands: 242,
+  Countrys.Western_Sahara: 243,
+  Countrys.Yemen: 244,
+  Countrys.Zambia: 245,
+  Countrys.Zimbabwe: 246,
+  Countrys.Kosovo: 247,
+  Countrys.Curacao: 248,
+  Countrys.Sint_Maarten_Dutch_part: 249,
 };
 
 extension _PublicTranslator on String {
@@ -553,9 +551,9 @@ extension _PublicTranslator on String {
   }
 }
 
-class CSCPickerPlus extends StatefulWidget {
-  /// CSC Picker Constructor
-  const CSCPickerPlus({
+class CountryPicker extends StatefulWidget {
+  /// Country Picker Constructor
+  const CountryPicker({
     super.key,
     this.onCountryChanged,
     this.onStateChanged,
@@ -609,7 +607,7 @@ class CSCPickerPlus extends StatefulWidget {
   final double? searchBarRadius;
   final double? dropdownDialogRadius;
 
-  final CscCountry? defaultCountry;
+  final Countrys? defaultCountry;
 
   final String countrySearchPlaceholder;
   final String stateSearchPlaceholder;
@@ -619,19 +617,19 @@ class CSCPickerPlus extends StatefulWidget {
   final String stateDropdownLabel;
   final String cityDropdownLabel;
 
-  final List<CscCountry>? countryFilter;
+  final List<Countrys>? countryFilter;
 
   @override
-  CSCPickerPlusState createState() => CSCPickerPlusState();
+  CountryPickerState createState() => CountryPickerState();
 }
 
-class CSCPickerPlusState extends State<CSCPickerPlus> {
+class CountryPickerState extends State<CountryPicker> {
   final List<String?> _cities = [];
   // final List<String?> _country = [];
   final List<Country?> _countryModels = [];
   // final List<String?> _states = [];
   final List<Region?> _statesModels = [];
-  List<CscCountry> _countryFilter = [];
+  List<Countrys> _countryFilter = [];
 
   String _selectedCity = 'City';
   String? _selectedCountry;
@@ -670,14 +668,16 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
     if (widget.defaultCountry != null) {
       log(_countryModels[Countries[widget.defaultCountry]!]?.name ?? '');
       _onSelectedCountry(
-          _countryModels[Countries[widget.defaultCountry]!]!.name!);
+        _countryModels[Countries[widget.defaultCountry]!]!.name!,
+      );
     }
   }
 
   ///Read JSON country data from assets
   Future<dynamic> getResponse() async {
-    var res = await rootBundle
-        .loadString('packages/csc_picker_plus/lib/assets/countries.json');
+    var res = await rootBundle.loadString(
+      'packages/country_picker_flutter/lib/assets/countries.json',
+    );
     return jsonDecode(res);
   }
 
@@ -716,8 +716,8 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
     if (model.name == _selectedCountry || model.nameAr == _selectedCountry) {
       _selectedCountry =
           widget.countryStateLanguage == CountryStateLanguage.arabic
-              ? model.nameAr
-              : model.name;
+          ? model.nameAr
+          : model.name;
     }
 
     if (!mounted) return;
@@ -737,20 +737,25 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
   Future<List<Country>> getSelectedCountryData() async {
     // log(_selectedCountry ?? 'No Selected Country');
     var response = await getResponse();
-    var country = widget.flagState == CountryFlag.ENABLE ||
+    var country =
+        widget.flagState == CountryFlag.ENABLE ||
             widget.flagState == CountryFlag.SHOW_IN_DROP_DOWN_ONLY
         ? response
-            .map((map) => Country.fromJson(map))
-            .where((country) =>
-                country.emoji + "    " + country.name == _selectedCountry ||
-                country.emoji + "    " + country.nameAr == _selectedCountry)
-            .toList()
+              .map((map) => Country.fromJson(map))
+              .where(
+                (country) =>
+                    country.emoji + "    " + country.name == _selectedCountry ||
+                    country.emoji + "    " + country.nameAr == _selectedCountry,
+              )
+              .toList()
         : response
-            .map((map) => Country.fromJson(map))
-            .where((country) =>
-                country.name == _selectedCountry ||
-                country.nameAr == _selectedCountry)
-            .toList();
+              .map((map) => Country.fromJson(map))
+              .where(
+                (country) =>
+                    country.name == _selectedCountry ||
+                    country.nameAr == _selectedCountry,
+              )
+              .toList();
 
     return country.cast<Country>();
   }
@@ -788,8 +793,8 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
       var state = selectedState?.where((item) {
         var stateName =
             widget.countryStateLanguage == CountryStateLanguage.englishOrNative
-                ? item.name
-                : item.nameAr;
+            ? item.name
+            : item.nameAr;
         return stateName == _selectedState;
       });
       // log('States Names: ${state?.first.toJson()}');
@@ -826,10 +831,12 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
       if (value != _selectedCountry) {
         _statesModels.clear();
         _cities.clear();
-        _selectedState =
-            widget.stateDropdownLabel.tr(widget.countryStateLanguage);
-        _selectedCity =
-            widget.cityDropdownLabel.tr(widget.countryStateLanguage);
+        _selectedState = widget.stateDropdownLabel.tr(
+          widget.countryStateLanguage,
+        );
+        _selectedCity = widget.cityDropdownLabel.tr(
+          widget.countryStateLanguage,
+        );
         if (widget.showStates) widget.onStateChanged?.call(null);
         if (widget.showCities) widget.onCityChanged?.call(null);
         _selectedCountry = value;
@@ -848,8 +855,9 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
       //code added in if condition
       if (value != _selectedState) {
         _cities.clear();
-        _selectedCity =
-            widget.cityDropdownLabel.tr(widget.countryStateLanguage);
+        _selectedCity = widget.cityDropdownLabel.tr(
+          widget.countryStateLanguage,
+        );
         if (widget.showCities) widget.onCityChanged?.call(null);
         _selectedState = value;
         if (widget.showCities) getCities();
@@ -872,48 +880,43 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      children: [
-        widget.layout == Layout.vertical
-            ? Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: <Widget>[
-                  countryDropdown(),
-                  widget.showStates
-                      ? const SizedBox(height: 10.0)
-                      : Container(),
-                  widget.showStates ? stateDropdown() : Container(),
-                  widget.showStates && widget.showCities
-                      ? const SizedBox(height: 10.0)
-                      : Container(),
-                  widget.showStates && widget.showCities
-                      ? cityDropdown()
-                      : Container()
-                ],
-              )
-            : Column(
-                children: [
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                    children: <Widget>[
-                      Expanded(child: countryDropdown()),
-                      widget.showStates
-                          ? const SizedBox(width: 10.0)
-                          : Container(),
-                      widget.showStates
-                          ? Expanded(child: stateDropdown())
-                          : Container(),
-                    ],
-                  ),
-                  const SizedBox(
-                    height: 10.0,
-                  ),
-                  widget.showStates && widget.showCities
-                      ? cityDropdown()
-                      : Container()
-                ],
-              ),
-      ],
+    return Container(
+      child: widget.layout == Layout.vertical
+          ? Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: <Widget>[
+                countryDropdown(),
+                widget.showStates ? const SizedBox(height: 10.0) : Container(),
+                widget.showStates ? stateDropdown() : Container(),
+                widget.showStates && widget.showCities
+                    ? const SizedBox(height: 10.0)
+                    : Container(),
+                widget.showStates && widget.showCities
+                    ? cityDropdown()
+                    : Container(),
+              ],
+            )
+          : Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: <Widget>[
+                    Expanded(child: countryDropdown()),
+                    widget.showStates
+                        ? const SizedBox(width: 10.0)
+                        : Container(),
+                    widget.showStates
+                        ? Expanded(child: stateDropdown())
+                        : Container(),
+                  ],
+                ),
+                const SizedBox(height: 10.0),
+                widget.showStates && widget.showCities
+                    ? cityDropdown()
+                    : Container(),
+              ],
+            ),
     );
   }
 
@@ -921,8 +924,9 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
   Widget countryDropdown() {
     return DropdownWithSearch(
       title: widget.countryDropdownLabel.tr(widget.countryStateLanguage),
-      placeHolder:
-          widget.countrySearchPlaceholder.tr(widget.countryStateLanguage),
+      placeHolder: widget.countrySearchPlaceholder.tr(
+        widget.countryStateLanguage,
+      ),
       selectedItemStyle: widget.selectedItemStyle,
       dropdownHeadingStyle: widget.dropdownHeadingStyle,
       itemStyle: widget.dropdownItemStyle,
@@ -936,7 +940,8 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
         return dropDownStringItem;
       }).toList(),
       isArabic: widget.countryStateLanguage == CountryStateLanguage.arabic,
-      selected: _selectedCountry ??
+      selected:
+          _selectedCountry ??
           widget.countryDropdownLabel.tr(widget.countryStateLanguage),
       //selected: _selectedCountry != null ? _selectedCountry : "Country",
       //onChanged: (value) => _onSelectedCountry(value),
@@ -953,8 +958,9 @@ class CSCPickerPlusState extends State<CSCPickerPlus> {
   Widget stateDropdown() {
     return DropdownWithSearch(
       title: widget.stateDropdownLabel.tr(widget.countryStateLanguage),
-      placeHolder:
-          widget.stateSearchPlaceholder.tr(widget.countryStateLanguage),
+      placeHolder: widget.stateSearchPlaceholder.tr(
+        widget.countryStateLanguage,
+      ),
       disabled: _statesModels.isEmpty ? true : false,
       items: _statesModels.map((dropDownStringItem) {
         return dropDownStringItem;
