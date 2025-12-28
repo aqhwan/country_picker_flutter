@@ -1,6 +1,6 @@
 name: country_picker_flutter
 description: "A Flutter package to display and search countries, states, and cities in Arabic, English, or the native language worldwide."
-version: 0.0.3
+version: 0.0.1
 homepage: https://github.com/aqhwan/country_picker_flutter.git
 
 environment:
